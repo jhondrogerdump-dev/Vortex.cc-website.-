@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -9,73 +11,194 @@
 <style>
 
 body{
-background:#0a0a0a;
+background: radial-gradient(circle at top,#050505,#000000);
 color:white;
-font-family:Arial, sans-serif;
+font-family:Segoe UI;
 margin:0;
+overflow-x:hidden;
 }
+
+
+/* Header */
 
 header{
-background:#000;
-padding:20px;
+
 text-align:center;
-font-size:28px;
-font-weight:bold;
-border-bottom:2px solid #111;
+font-size:40px;
+padding:30px;
+
+color:#00ff88;
+
+animation: glow 2s infinite alternate;
+
 }
 
+
+/* Glow Animation */
+
+@keyframes glow{
+
+from{
+
+text-shadow:
+0 0 10px #00ff88,
+0 0 20px #00ff88;
+
+}
+
+to{
+
+text-shadow:
+0 0 25px #00ff88,
+0 0 50px #00ff88;
+
+}
+
+}
+
+
+
+/* Container */
+
 .container{
+
 display:flex;
 justify-content:center;
-margin-top:60px;
+margin-top:80px;
+
 }
+
+
+/* Panel */
 
 .panel{
 
-background:#111;
-width:350px;
-padding:25px;
-border-radius:10px;
-box-shadow:0 0 20px rgba(0,0,0,0.7);
+background:rgba(20,20,20,0.9);
+
+width:400px;
+
+padding:30px;
+
+border-radius:15px;
+
+border:1px solid #00ff88;
+
+box-shadow:
+
+0 0 30px rgba(0,255,120,0.3);
+
+transition:0.4s;
 
 }
 
-.title{
-font-size:22px;
+
+/* Panel Hover */
+
+.panel:hover{
+
+transform:scale(1.05);
+
+box-shadow:
+
+0 0 60px rgba(0,255,120,0.7);
+
+}
+
+
+/* Script Title */
+
+.scriptTitle{
+
+font-size:24px;
+
 margin-bottom:10px;
+
+color:#00ff88;
+
+animation: glow 3s infinite alternate;
+
 }
+
+
+/* Status */
 
 .status{
 
 color:#00ff00;
+
 font-weight:bold;
+
 margin-bottom:15px;
 
 }
 
+
+/* Description */
+
 .desc{
 
-color:#aaa;
-margin-bottom:20px;
+color:#bbb;
+
+margin-bottom:25px;
+
+line-height:1.6;
 
 }
+
+
+/* Button */
 
 .button{
 
-background:#00ff00;
-color:black;
-border:none;
-padding:12px;
+background:transparent;
+
+border:2px solid #00ff88;
+
+color:#00ff88;
+
+padding:15px;
+
 width:100%;
-border-radius:6px;
+
+border-radius:10px;
+
+font-size:16px;
+
 cursor:pointer;
-font-weight:bold;
+
+transition:0.3s;
 
 }
 
+
+/* Button Hover */
+
 .button:hover{
 
-background:#00cc00;
+background:#00ff88;
+
+color:black;
+
+box-shadow:
+
+0 0 25px #00ff88;
+
+}
+
+
+/* Footer */
+
+.footer{
+
+position:fixed;
+
+bottom:10px;
+
+width:100%;
+
+text-align:center;
+
+color:#555;
 
 }
 
@@ -83,36 +206,103 @@ background:#00cc00;
 
 </head>
 
+
+
 <body>
 
+
 <header>
+
 Vortex.cc Scripts
+
 </header>
+
+
 
 <div class="container">
 
+
+
 <div class="panel">
 
-<div class="title">
+
+
+<div class="scriptTitle">
+
 Vortex.cc Basketball Legends
+
 </div>
+
+
 
 <div class="status">
+
 ● Online
+
 </div>
+
+
 
 <div class="desc">
-Best Basketball Legends script.
-Fast, smooth and updated.
+
+Premium Basketball Legends Script
+
+✔ Smooth Aimbot
+
+✔ Auto Green
+
+✔ Fast Updates
+
+✔ Clean UI
+
 </div>
 
-<button class="button">
-Execute Script
+
+
+<button class="button" onclick="copyScript()">
+
+Copy Script
+
 </button>
 
-</div>
+
 
 </div>
+
+
+
+</div>
+
+
+
+<div class="footer">
+
+Vortex.cc © 2026
+
+</div>
+
+
+
+<script>
+
+function copyScript(){
+
+
+var script = `loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/59cdc0b6b33edb8b3776d638fff57357b9fd483cb09d8cc7dd60c745075a4f2a/download"))()`;
+
+
+navigator.clipboard.writeText(script);
+
+
+alert("Script Copied!");
+
+}
+
+
+</script>
+
+
 
 </body>
+
 </html>
